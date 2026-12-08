@@ -1,0 +1,19 @@
+[*] Wallace-tree multiplier
+[*] Usage: gtkwave sim/tb_wallace_tree_multiplier.vcd waves/tb_wallace_tree_multiplier.gtkw
+[timestart] 0
+[signals_width] 260
+[sst_expanded] 1
+@200
+-Multiplier
+@28
+tb_wallace_tree_multiplier.clk
+@28
+tb_wallace_tree_multiplier.reset_n
+@24
+tb_wallace_tree_multiplier.red_ac_iso[7:0]
+@24
+tb_wallace_tree_multiplier.ir_dc_iso[7:0]
+@24
+tb_wallace_tree_multiplier.mult_result[15:0]
+[pattern_trace] 1
+[pattern_trace] 0

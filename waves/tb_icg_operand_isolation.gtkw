@@ -1,0 +1,31 @@
+[*] ICG and operand isolation
+[*] Usage: gtkwave sim/tb_icg_operand_isolation.vcd waves/tb_icg_operand_isolation.gtkw
+[timestart] 0
+[signals_width] 260
+[sst_expanded] 1
+@200
+-Clock gating
+@28
+tb_icg_operand_isolation.dut.clk
+@28
+tb_icg_operand_isolation.dut.reset_n
+@28
+tb_icg_operand_isolation.dut.clk_en
+@28
+tb_icg_operand_isolation.dut.latch_out
+@28
+tb_icg_operand_isolation.dut.gated_clk
+@200
+-Operand isolation
+@28
+tb_icg_operand_isolation.dut.sample_valid
+@24
+tb_icg_operand_isolation.dut.red_ac_in[7:0]
+@24
+tb_icg_operand_isolation.dut.ir_dc_in[7:0]
+@24
+tb_icg_operand_isolation.dut.red_ac_out[7:0]
+@24
+tb_icg_operand_isolation.dut.ir_dc_out[7:0]
+[pattern_trace] 1
+[pattern_trace] 0

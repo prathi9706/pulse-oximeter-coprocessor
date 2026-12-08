@@ -1,0 +1,15 @@
+{
+    "DESIGN_NAME": "pulse_oximeter_coprocessor",
+    "VERILOG_FILES": [
+        "dir::src/icg_operand_isolation.v",
+        "dir::src/wallace_tree_multiplier.v",
+        "dir::src/carry_save_accumulator.v",
+        "dir::src/pulse_oximeter_coprocessor.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20,
+    "PNR_SDC_FILE": "dir::constraints/pulse_oximeter_coprocessor.sdc",
+    "SIGNOFF_SDC_FILE": "dir::constraints/pulse_oximeter_coprocessor.sdc",
+    "FP_CORE_UTIL": 40,
+    "PL_TARGET_DENSITY_PCT": 55
+}

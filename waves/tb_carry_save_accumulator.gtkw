@@ -1,0 +1,25 @@
+[*] Structural carry-save accumulator
+[*] Usage: gtkwave sim/tb_carry_save_accumulator.vcd waves/tb_carry_save_accumulator.gtkw
+[timestart] 0
+[signals_width] 260
+[sst_expanded] 1
+@200
+-Control
+@28
+tb_carry_save_accumulator.dut.clk
+@28
+tb_carry_save_accumulator.dut.reset_n
+@28
+tb_carry_save_accumulator.dut.enable
+@200
+-Datapath
+@24
+tb_carry_save_accumulator.dut.mult_product[15:0]
+@22
+tb_carry_save_accumulator.dut.sum_reg[23:0]
+@22
+tb_carry_save_accumulator.dut.carry_reg[23:0]
+@24
+tb_carry_save_accumulator.dut.accumulated_pulse[23:0]
+[pattern_trace] 1
+[pattern_trace] 0
