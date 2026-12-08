@@ -16,5 +16,8 @@ Four self-checking testbenches, including all 65,536 multiplier operand pairs. S
 ## Run
     bash run_sim.sh
 
+<img width="795" height="280" alt="image" src="https://github.com/user-attachments/assets/c7a46580-da6e-416d-b06a-10ee486cdb7c" />
+
+
 Needs Icarus Verilog. See [FLOW.md](FLOW.md) for the SkyWater 130 nm tool flow.
 
